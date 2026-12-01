@@ -31,7 +31,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
     privacy: {
       title: "Privacy Policy",
       eyebrow: "Website information",
-      lastUpdated: "Last updated: November 26, 2026",
+      lastUpdated: "Last updated: December 1, 2026",
       intro:
         "This notice explains how information is handled when you visit the Peperuda website or contact our team.",
       sections: [
@@ -64,6 +64,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
           heading: "Donations and external services",
           paragraphs: [
             "Donations can be made using the bank details or third-party services presented on this website, including PayPal and Revolut. Those providers process payment and account information under their own privacy notices. Peperuda does not receive your payment credentials through this website.",
+            "Donations to the Swiss bank account are received by Globe Mission Schweiz (4934 Madiswil, Switzerland), which uses your name, account details and the payment reference \"Peperuda Bulgarien / GMS 497\" to allocate your donation to Peperuda and, where applicable, to issue a donation receipt for tax purposes. Donations through the German PayPal account are processed by PayPal under its own privacy notice, and the account holder receives the details PayPal shares with recipients, such as your name, email address and the donation amount.",
             "Links to social networks and other external websites are governed by the privacy terms of those services. We do not control their data practices.",
           ],
         },
@@ -152,7 +153,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
     privacy: {
       title: "Политика за поверителност",
       eyebrow: "Информация за сайта",
-      lastUpdated: "Последна актуализация: 26 ноември 2026 г.",
+      lastUpdated: "Последна актуализация: 1 декември 2026 г.",
       intro:
         "Тази политика обяснява как се обработва информацията, когато посещавате сайта на „Пеперуда“ или се свързвате с нашия екип.",
       sections: [
@@ -185,6 +186,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
           heading: "Дарения и външни услуги",
           paragraphs: [
             "Дарения могат да бъдат направени чрез банковите данни или услугите на трети страни, посочени на сайта, включително PayPal и Revolut. Тези доставчици обработват платежна информация и данни за профила съгласно собствените си политики за поверителност. „Пеперуда“ не получава вашите данни за плащане чрез този сайт.",
+            "Даренията по швейцарската банкова сметка се получават от Globe Mission Schweiz (4934 Madiswil, Швейцария), която използва вашето име, данните на сметката ви и основанието за плащане „Peperuda Bulgarien / GMS 497“, за да разпредели дарението ви към „Пеперуда“ и, когато е приложимо, да издаде удостоверение за дарение за данъчни цели. Даренията чрез германската PayPal сметка се обработват от PayPal съгласно неговата политика за поверителност, а титулярят на сметката получава данните, които PayPal предоставя на получателите, например вашето име, имейл адрес и размера на дарението.",
             "Връзките към социални мрежи и други външни сайтове се уреждат от политиките на съответните услуги. Ние не контролираме техните практики за обработване на данни.",
           ],
         },
@@ -273,7 +275,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
     privacy: {
       title: "Datenschutzerklärung",
       eyebrow: "Informationen zur Website",
-      lastUpdated: "Zuletzt aktualisiert: 26. November 2026",
+      lastUpdated: "Zuletzt aktualisiert: 1. Dezember 2026",
       intro:
         "Diese Erklärung beschreibt, wie mit Informationen umgegangen wird, wenn Sie die Website von Peperuda besuchen oder unser Team kontaktieren.",
       sections: [
@@ -306,6 +308,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
           heading: "Spenden und externe Dienste",
           paragraphs: [
             "Spenden können über die auf dieser Website angegebene Bankverbindung oder über Dienste Dritter wie PayPal und Revolut erfolgen. Diese Anbieter verarbeiten Zahlungs- und Kontoinformationen gemäß ihren eigenen Datenschutzerklärungen. Peperuda erhält über diese Website keine Zahlungsdaten von Ihnen.",
+            "Spenden auf das Schweizer Bankkonto gehen an Globe Mission Schweiz (4934 Madiswil, Schweiz). Globe Mission Schweiz verwendet Ihren Namen, Ihre Kontodaten und den Zahlungsvermerk „Peperuda Bulgarien / GMS 497“, um Ihre Spende Peperuda zuzuordnen und gegebenenfalls eine Spendenbescheinigung für steuerliche Zwecke auszustellen. Spenden über das deutsche PayPal-Konto werden von PayPal gemäß dessen eigener Datenschutzerklärung verarbeitet; der Kontoinhaber erhält die Angaben, die PayPal an Empfänger weitergibt, etwa Ihren Namen, Ihre E-Mail-Adresse und den Spendenbetrag.",
             "Für Links zu sozialen Netzwerken und anderen externen Websites gelten die Datenschutzbestimmungen der jeweiligen Dienste. Wir haben keinen Einfluss auf deren Umgang mit Daten.",
           ],
         },
