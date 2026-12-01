@@ -98,7 +98,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
     terms: {
       title: "Terms of Service",
       eyebrow: "Using this website",
-      lastUpdated: "Last updated: November 26, 2026",
+      lastUpdated: "Last updated: December 1, 2026",
       intro:
         "These terms apply to your use of the Peperuda website. By using the site, you agree to them. If you do not agree, please stop using the site.",
       sections: [
@@ -118,6 +118,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
           heading: "Donations and third-party services",
           paragraphs: [
             "Donation information and third-party payment options are provided to help visitors support Peperuda's work. Bank transfers and payments through services such as PayPal or Revolut are handled by the relevant provider and are subject to that provider's terms and instructions.",
+            "Donations can be made to Peperuda's Bulgarian bank account, to a Swiss bank account held by Globe Mission Schweiz (4934 Madiswil, Switzerland) or through a German PayPal account. Please choose the account for your country and, for the Swiss account, always include the payment reference \"Peperuda Bulgarien / GMS 497\" so your donation reaches Peperuda. Donations made to the Swiss and German accounts are tax-deductible; how much you can deduct depends on your personal tax situation and the rules in your country.",
             "Program descriptions explain our current work and plans; they are not a guarantee of a particular outcome. For questions about a donation made through an external service, contact that service for payment support and contact Peperuda about the program itself.",
           ],
         },
@@ -220,7 +221,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
     terms: {
       title: "Общи условия",
       eyebrow: "Използване на сайта",
-      lastUpdated: "Последна актуализация: 26 ноември 2026 г.",
+      lastUpdated: "Последна актуализация: 1 декември 2026 г.",
       intro:
         "Тези условия важат за използването на сайта на „Пеперуда“. С използването му се съгласявате с тях. Ако не сте съгласни, моля, преустановете използването на сайта.",
       sections: [
@@ -240,6 +241,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
           heading: "Дарения и услуги на трети страни",
           paragraphs: [
             "Информацията за дарения и опциите за плащане чрез трети страни са предоставени, за да могат посетителите да подкрепят дейността на „Пеперуда“. Банковите преводи и плащанията чрез услуги като PayPal или Revolut се обработват от съответния доставчик и са подчинени на неговите условия и инструкции.",
+            "Дарения могат да се правят по българската банкова сметка на „Пеперуда“, по швейцарска банкова сметка на Globe Mission Schweiz (4934 Madiswil, Швейцария) или чрез германска PayPal сметка. Моля, изберете сметката за вашата държава, а при швейцарската сметка винаги посочвайте основанието „Peperuda Bulgarien / GMS 497“, за да достигне дарението ви до „Пеперуда“. Даренията по швейцарската и германската сметка се приспадат от данъците; размерът на облекчението зависи от личното ви данъчно положение и правилата във вашата държава.",
             "Описанията на програмите представят текущата ни дейност и планове; те не гарантират конкретен резултат. За въпроси относно плащане чрез външна услуга се обърнете към доставчика, а за въпроси относно програмата — към „Пеперуда“.",
           ],
         },
@@ -342,7 +344,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
     terms: {
       title: "Nutzungsbedingungen",
       eyebrow: "Nutzung dieser Website",
-      lastUpdated: "Zuletzt aktualisiert: 26. November 2026",
+      lastUpdated: "Zuletzt aktualisiert: 1. Dezember 2026",
       intro:
         "Diese Bedingungen gelten für Ihre Nutzung der Website von Peperuda. Mit der Nutzung der Website stimmen Sie ihnen zu. Wenn Sie nicht einverstanden sind, nutzen Sie die Website bitte nicht weiter.",
       sections: [
@@ -362,6 +364,7 @@ const documents: Record<Language, Record<LegalDocumentKind, LegalDocument>> = {
           heading: "Spenden und Dienste Dritter",
           paragraphs: [
             "Spendeninformationen und Zahlungsoptionen über Dritte werden bereitgestellt, damit Besucher die Arbeit von Peperuda unterstützen können. Banküberweisungen und Zahlungen über Dienste wie PayPal oder Revolut werden vom jeweiligen Anbieter abgewickelt und unterliegen dessen Bedingungen und Anweisungen.",
+            "Spenden sind auf das bulgarische Bankkonto von Peperuda, auf ein Schweizer Bankkonto von Globe Mission Schweiz (4934 Madiswil, Schweiz) oder über ein deutsches PayPal-Konto möglich. Bitte wählen Sie das Konto für Ihr Land und geben Sie beim Schweizer Konto immer den Zahlungsvermerk „Peperuda Bulgarien / GMS 497“ an, damit Ihre Spende Peperuda erreicht. Spenden auf die Schweizer und deutschen Konten sind steuerlich absetzbar; in welcher Höhe, hängt von Ihrer persönlichen steuerlichen Situation und den Regeln in Ihrem Land ab.",
             "Programmbeschreibungen erläutern unsere aktuelle Arbeit und unsere Pläne; sie garantieren kein bestimmtes Ergebnis. Bei Fragen zu einer Spende über einen externen Dienst wenden Sie sich für Zahlungsfragen an diesen Dienst und für Fragen zum Programm an Peperuda.",
           ],
         },
